@@ -32,11 +32,13 @@ Hold `F18`, then press:
 | `1` / `2` | Jump to the top-left / top-right quarter of the current monitor |
 | `3` / `4` | Jump to the bottom-left / bottom-right quarter of the current monitor |
 
-### Monitors and windows
+### Monitors, desktops, and windows
 
 | Shortcut | Action | Handled by |
 | --- | --- | --- |
 | `⌃1` `⌃2` `⌃3` | Move the cursor to monitor 1, 2, or 3 | Karabiner |
+| `⌥1` / `⌥3` | Switch to the desktop on the left / right | macOS |
+| `⌥2` | Open Mission Control | macOS |
 | `⌥⌘←` / `⌥⌘→` | Send the window to the previous / next monitor | Rectangle |
 | `⌃⌥⌘←` / `⌃⌥⌘→` | Snap the window to the left / right half | Rectangle |
 | `⌃⌥⌘↑` / `⌃⌥⌘↓` | Snap the window to the first / last third | Rectangle |
@@ -57,7 +59,8 @@ Hold `F18`, then press:
 3. Open each app once and grant the permissions it asks for.
 4. Run `./install.sh`. It backs up the current settings to `~/.no-mouse-no-cry-backup` first.
 5. In System Settings > Keyboard > Keyboard Shortcuts > Input Sources, change the shortcut for "Select next source in Input menu" by pressing `Caps Lock`. macOS records it as `F19`.
-6. Check that `⌃1` `⌃2` `⌃3` go to the right monitors. The numbering depends on how that Mac orders its monitors.
+6. In System Settings > Keyboard > Keyboard Shortcuts > Mission Control, set "Mission Control" to `⌥2`, "Move left a space" to `⌥1`, and "Move right a space" to `⌥3`.
+7. Check that `⌃1` `⌃2` `⌃3` go to the right monitors. The numbering depends on how that Mac orders its monitors.
 
 ## Save changes
 
