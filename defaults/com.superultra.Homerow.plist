@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>KeyboardShortcuts_clickMode</key>
+	<string>{"carbonKeyCode":51,"carbonModifiers":768,"mouseButtonNumbers":[],"modifierKeyCodes":[]}</string>
+	<key>SUEnableAutomaticChecks</key>
+	<false/>
+	<key>SUHasLaunchedBefore</key>
+	<true/>
+	<key>auto-activate-mission-control</key>
+	<false/>
+	<key>chain-clicks</key>
+	<false/>
+	<key>check-for-updates-automatically</key>
+	<false/>
+	<key>completedOnboarding</key>
+	<true/>
+	<key>dash-speed-multiplier</key>
+	<real>3.5</real>
+	<key>disabled-bundle-paths</key>
+	<array/>
+	<key>enableSoundEffects</key>
+	<false/>
+	<key>label-font-size</key>
+	<real>12</real>
+	<key>launch-at-login</key>
+	<true/>
+	<key>non-search-shortcut</key>
+	<string>⇧⌘⌫</string>
+	<key>scroll-px-per-ms</key>
+	<real>2</real>
+	<key>shortcuts-migrated-v1</key>
+	<true/>
+	<key>theme-id</key>
+	<string>original</string>
+</dict>
+</plist>
